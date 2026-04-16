@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+#amount{
+    position: relative;
+    margin: 20px;
+    padding: 5px;
+    width: 200px;
+    font-size: 16px;
+    background-color: #ccc;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#to{
+    position: relative;
+    margin: 10px;
+    padding: 5px;
+    width: 100px;
+    font-size: 16px;
+    background-color: #ccc;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#from{
+    position: relative;
+    margin: 10px;
+    padding: 5px;
+    width: 100px;
+    font-size: 16px;
+    background-color: #ccc;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#convert{
+    position: relative;
+    margin: 20px;
+    padding: 5px;
+    width: 200px;
+    font-size: 16px;
+    background-color: #ccc;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#result{
+    position: relative;
+    margin: 20px;
+    padding: 20px;
+    width: 200px;
+    font-size: 16px;
+    background-color: #ccc;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+

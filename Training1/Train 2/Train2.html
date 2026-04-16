@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up & Login page</title>
+    <link rel="stylesheet" href="Train2.css">
+    
+  </head>
+  <body>
+  <h3 id="head">Sign Up & Login</h3>
+
+<!-- Login Form -->
+  <form class="form" id="loginForm">
+  <h3>Login</h3>
+  <input type="text" id="loginUser" placeholder="Username" required><br> <br>
+  <input type="password" id="loginPass" placeholder="Password" required><br>
+  <br>
+  <button type="submit">Submit</button> <br><br>
+
+    <p>
+      Don't have an account?
+      <span class="Goback" id="goSignup"><button type="button" class="backbtn">Sign up</button></span>
+    </p>
+    </form>
+
+<!-- Signup Form -->
+<form class="form" id="signupForm" style="display:none;">
+  <h3>Sign Up</h3>
+  <input type="text" id="signupUser" placeholder="Username" required><br><br>
+  <input type="email" id="signupEmail" placeholder="Email" required><br><br>
+  <input type="password" id="signupPass" placeholder="Password" required><br><br>
+  <button type="submit">Submit</button><br><br>
+
+    <p>
+      Already have an account?
+      <span class="Goback" id="goLogin"><button type="button" class="backbtn">Login</button></span>
+    </p>
+</form>
+
+<p id="output"></p>
+
+
+<script src="Train2.js"></script>
+</body>
+</html>
